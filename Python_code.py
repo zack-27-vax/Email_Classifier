@@ -4,7 +4,7 @@ from collections import Counter
 
 nlp = spacy.load("en_core_web_sm")
 
-df = pd.read_csv("Big_Projects/Big_Projects/Email_Classifier/Emails.csv")
+df = pd.read_csv("Emails.csv")
 
 print("".center(23, "="))
 print("EMAIL CLASSIFIER REPORT")
